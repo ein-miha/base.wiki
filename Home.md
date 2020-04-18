@@ -13,3 +13,8 @@
 * https://www.isometriclove.com/ isometric objects
 * https://personas.draftbit.com/ kleiner Avatar generator
 * https://getavataaars.com/?clotheType=CollarSweater Avatar generator
+
+## UI Resources
+https://uidesigndaily.com/
+https://uimovement.com/
+https://www.siteinspire.com/ Webseiten Showcase
