@@ -1,5 +1,3 @@
-## SVG Illustration
-
 * https://undraw.co/illustrations kostenlose Illustrationen
 * https://www.manypixels.co/gallery/ free, praktischer Farbwechsel
 * https://isometric.online/ free isometric illustrations
@@ -14,10 +12,3 @@
 * https://www.isometriclove.com/ isometric objects
 * https://personas.draftbit.com/ kleiner Avatar generator
 * https://getavataaars.com/?clotheType=CollarSweater Avatar generator
-
-* https://www.drawkit.io/product/covid-19-illustrations COVID illustrations
-
-<details>
-  <summary>For speed, use System Font Stacks (incl. Segoe and Roboto)</summary>
-ok
-</details>
