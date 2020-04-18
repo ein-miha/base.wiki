@@ -2,7 +2,7 @@
 * [undraw.co](https://undraw.co/illustrations) kostenlose Illustrationen
 * [manypixels.co](https://www.manypixels.co/gallery/) free, praktischer Farbwechsel
 * [isometric.online](https://isometric.online/) free isometric illustrations
-* https://www.glazestock.com/
+* [glazestock.com](https://www.glazestock.com/) nice
 * https://lukaszadam.com/illustrations
 * https://www.humaaans.com/ Mix-&-match illustrations of people with a design library. Lego mit Menschen.
 * https://www.opendoodles.com/ sketch-mäßig
