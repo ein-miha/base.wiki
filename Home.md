@@ -5,9 +5,9 @@
 * [glazestock.com](https://www.glazestock.com/) nice
 * [lukaszadam.com/illustrations](https://lukaszadam.com/illustrations)
 * [humaaans.com](https://www.humaaans.com/) Mix-&-match illustrations of people with a design library. Lego mit Menschen.
-* https://www.opendoodles.com/ sketch-mäßig
-* https://pimpmydrawing.com/ Personen, Bäume, Autos - Silhouetten und Flächen als AI
-* https://icons8.com/icon/pack/emoji/emoji Emoji
+* [opendoodles.com](https://www.opendoodles.com/) sketch-mäßig
+* [pimpmydrawing.com](https://pimpmydrawing.com/) Personen, Bäume, Autos - Silhouetten und Flächen als AI
+* [Icons 8 Emojis](https://icons8.com/icon/pack/emoji/emoji) Emojis
 * https://www.karthiksrinivas.in/charco 16 handdrawn illustrations
 * https://github.com/MariaLetta/mega-doodles-pack Over 160 doodle elements (clouds, cactuses, stars, monsters, donuts, rockets, pizzas, hearts, sneakers, pencils, diamonds, cats, hands, rainbows, arrows, mobile phones
 * https://www.isometriclove.com/ isometric objects
