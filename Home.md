@@ -3,8 +3,8 @@
 * [manypixels.co](https://www.manypixels.co/gallery/) free, praktischer Farbwechsel
 * [isometric.online](https://isometric.online/) free isometric illustrations
 * [glazestock.com](https://www.glazestock.com/) nice
-* https://lukaszadam.com/illustrations
-* https://www.humaaans.com/ Mix-&-match illustrations of people with a design library. Lego mit Menschen.
+* [lukaszadam.com/illustrations](https://lukaszadam.com/illustrations)
+* [humaaans.com](https://www.humaaans.com/) Mix-&-match illustrations of people with a design library. Lego mit Menschen.
 * https://www.opendoodles.com/ sketch-mäßig
 * https://pimpmydrawing.com/ Personen, Bäume, Autos - Silhouetten und Flächen als AI
 * https://icons8.com/icon/pack/emoji/emoji Emoji
@@ -15,6 +15,6 @@
 * https://getavataaars.com/?clotheType=CollarSweater Avatar generator
 
 ## UI Resources
-https://uidesigndaily.com/
-https://uimovement.com/
-https://www.siteinspire.com/ Webseiten Showcase
+* https://uidesigndaily.com/
+* https://uimovement.com/
+* https://www.siteinspire.com/ Webseiten Showcase
